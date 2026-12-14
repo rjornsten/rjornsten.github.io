@@ -36,36 +36,34 @@ Academic Appointments
 
 Service and leadership
 ======
-* 2018 - present: Vice-dean for research and research infrastructures
-  * Faculty of Science
-  * University of Gothenburg
+* Vice-chair WASP research management group, 2026-2028
+* Member of WASP-DDLS panel, joint WASP/WASP-HS/DDLS conference committee
+* Panel member grant application evaluations DDLS WABI
  
-* 2024 academic service
-  * Member of WASP-DDLS panel, joint WASP/WASP-HS/DDLS conference committee
-  * Panel member grant application evaluations DDLS WABI
-  * NRC (Norweigian research council) evaluation of Mathematics, ICT and Technology. Chair of the area and university committees. Member of the national committee.
-  * External reviewer: KTH associate professor in mathematical statistics, KTH DDLS assistant professor, LiU professor promotion, UU docent promotion, UmU docent promotion.
-  * Opponent KTH, Thesis committee KTH, SU 
+* Past academic service (select)
+  * 2018 - 2026: Vice-dean for research and research infrastructures, Faculty of Science, University of Gothenburg
+  * Research Council of Norway, evaluation of Mathematics, ICT and Technology. Chair of the area and university committees. Member of the national committee, 2024.
   
 Current grants and awards
 ======
+* Knut & Alice Wallenberg Foundation. ”MUSIC – Mapping and Understanding Spatio-temporal adaptation In Cancer””. 2027-2032. co-PI. PI Maria Tenje (27MKr, 5MKr for Jörnsten).
 * Vetenskapsrådet (Swedish Research Council) Project Research Grant, ”Investigating deep learning through the lense of adaptive kernels”, 2025-2029. VR 2024-05762 4MKr. (PI)
 * SSF MRC grant: ”CNSx3: Person-centered brain-on-chip models for data-accelerated therapeutic
 research” 60MKr. (1 PhD student to Jörnsten + 500tKr).
 * Swedish Energy Agency. ”FEAT: Fordonshantering för effektiva och hållbara elekriska mikromo-
 bilitetssystem” 2023-2024. Postdoc grant. co-PI (PI Jiaming Wang, co-PI Balazs Kulcsar). (5%
 research)
-* Knut & Alice Wallenberg foundation. ”The Routes of Glioblastoma and their Patient-Specific Vul-
+* Knut & Alice Wallenberg Foundation. ”The Routes of Glioblastoma and their Patient-Specific Vul-
 nerabilities”. 2023-2028. co-PI. PI Sven Nelander. (38MKr, 3.9MKr for Jörnsten).
 * Wallenberg Foundation (WASP) PhD grant. ”Evaluated mutual information bounds for learning and
 meta-learning”. 2023-2028. co-PI. (PI Giuseppe Durisi) (1 fully funded PhD student, 5% research
 for Jörnsten)
-* WASP-DDLS postdoc grant. ”Massively parallel in vivo gene editing and AI modeling to decipher
-brain tumor invasion”. 2022-2024. WASP PI (DDLS PI Sven Nelander).
-* WASP-DDLS postdoc grant. ”Data integration via auto-encoders with biological constraints”. 2022-2024. WASP PI (DDLS PI Mika Gustafsson)
 
 Additional grants and awards (recent 10 years)
 ======
+* WASP-DDLS postdoc grant. ”Massively parallel in vivo gene editing and AI modeling to decipher
+brain tumor invasion”. 2022-2024. WASP PI (DDLS PI Sven Nelander).
+* WASP-DDLS postdoc grant. ”Data integration via auto-encoders with biological constraints”. 2022-2024. WASP PI (DDLS PI Mika Gustafsson)
 * Vetenskapsrådet (Swedish Research Council) Project Research Grant, ”Robust and Interpretable
 Deep Learners for Predictive Modeling.” (2020-2023) PI. (co-PI Johan Jonasson) (3.2MKr)
 * Albert Wallin’s research award, The Royal Society of Arts and Sciences in Gothenburg, 2019
@@ -82,12 +80,12 @@ large-scale human cancer studies: data integration, validation, and multiresolut
 
 Publications
 ======
-Number of peer-reviewed publications (excluding manuscripts, submissions, and revised submissions):
-57: 45 journal papers and 12 peer-reviewed book chapters or peer-reviewed conference papers.
+(2026-12) Number of peer-reviewed publications (excluding manuscripts, submissions, and revised submissions):
+63: 48 journal papers and 15 peer-reviewed book chapters or peer-reviewed conference papers.
 
-H-index: 26, i10-index: 37 
+H-index: 27, i10-index: 44 
 
-Number of citations: 2722 
+Number of citations: 3714 
 
 [scholar.google page](https://scholar.google.com/citations?user=SO9llAMAAAAJ&hl=sv)
 
@@ -96,13 +94,11 @@ Number of citations: 2722
 Supervision
 ======
 ***Current supervision:***
-* PhD students: Vincent Szolnoky (funded by Centiro Solutions, WASP affiliated).
-* Postdocs: Adam Malik (funded by WASP-DDLS), Ziming Wang (funded by Chalmers AI research center and the Swedish Research Council)
-* Co-supervision: Madeline Skeppsas (UU)
+* PhD students: Vincent Szolnoky (funded by Centiro Solutions, WASP affiliated), André Lasses Armantowski, Linnea Hallin.
+* Co-supervision: Filippa Kruse (UU), Madeline Skeppsas (UU), Jayadev Naram (CTH)
   
-***Past supervision***; Sanjiv Dwivedi (postdoc), Felix Held, Oskar Allerbo, Olof Zetterqvist (WASP
-student, main advisor Johan Jonasson), Ida Larsson (co), Emil Rosén(co), Jonatan Kallus, Patrik
+***Past supervision***; Adam Malik (postdoc), Ziming Wang (postdoc), Sanjiv Dwivedi (postdoc), Felix Held, Oskar Allerbo, Olof Zetterqvist (WASP student, main advisor Johan Jonasson), Ida Larsson (co), Emil Rosén(co), Jonatan Kallus, Patrik
 Johansson(co), Teresia Kling(co), Jose Sanchez, Alexandra Jauhainen(co)
-* 60+ MSc students, academic and industry
+* 70+ MSc students, academic and industry
   
 
