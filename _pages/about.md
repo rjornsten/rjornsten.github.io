@@ -13,12 +13,8 @@ My group consists of students and postdocs, and master students that work on in-
 
 What's new?
 ------------
-* Our paper [Reconstructing the regulatory programs underlying the phenotypic plasticity of neural cancers](https://www.nature.com/articles/s41467-024-53954-3) has now appeared in Nature Communications. Congratulations to Ida Larsson and Felix Helt and the Nelander group!
-* Congratulations to postdoc Ziming Wang! A link to [SE(3)-bi-equivariant Transformers for Point Cloud Assembly](https://nips.cc/virtual/2024/poster/96020) which was accepted to [NeurIPS 2024](https://nips.cc/Conferences/2024).
-* Very happy to be a recipient of a new VR project grant "Investigating deep learning through the lens of adaptive kernels"! Looking to hire a new PhD student come fall 2025 - [Link to the application system](https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=p36059)
-Only applications submitted through the formal electronic system will be reviewed.
-* Excited to be part of the new multi-disciplinary research center [CNSx3: Transformative Models for Brain Diseases](https://strategiska.se/en/press-release/copy-of-the-brain-gets-sek-60-million/)! Looking to hire a PhD student starting fall 2025. [Link to the application system](https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=p36136). Only applications submitted through the formal electronic system will be reviewed. The [CNSx3 website](https://cnsx3.se/) is now up and running. 
-
+* Our paper [Reconstructing the single-cell spatiotemporal dynamics of glioblastoma invasion](https://www.nature.com/articles/s41467-026-78908-9) has appeared in Nature Communcations. Congratulations to Hitesh Mangukiya and Madeleine Skeppås and all of the Nelander lab, and PhD students here at Chalmers/GU André Lasses Armatowski and  Linnea Hallin.
+* Very happy to be a part of the recently awarded KAW project "MUSIC – Mapping and Understanding Spatio-temporal adaptation In Cancer" with [Maria Tenje](https://www.uu.se/kontakt-och-organisation/personal?query=N14-1323), Uppsala University. We will hire a new PhD student come fall 2027 - check this page for updates!
 
 Research profile
 ------
