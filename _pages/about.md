@@ -15,6 +15,7 @@ What's new?
 ------------
 * Our paper [Reconstructing the single-cell spatiotemporal dynamics of glioblastoma invasion](https://www.nature.com/articles/s41467-026-78908-9) has appeared in Nature Communcations. Congratulations to Hitesh Mangukiya and Madeleine Skeppås and all of the Nelander lab, and PhD students here at Chalmers/GU André Lasses Armatowski and  Linnea Hallin.
 * Very happy to be a part of the recently awarded KAW project "MUSIC – Mapping and Understanding Spatio-temporal adaptation In Cancer" with [Maria Tenje](https://www.uu.se/kontakt-och-organisation/personal?query=N14-1323), Uppsala University. We will hire a new PhD student come fall 2027 - check this page for updates!
+* I am excited to be part of the multidisciplinary research center [CNSx3](https://cnsx3.se/), where researchers from UU, LiU, CTH and GU together with Navinci and Key to Brain work to develop new organoid-on-chip methods for novel therapeutic systems. 
 
 Research profile
 ------
@@ -35,9 +36,9 @@ Together with [Balazs Kulcsar](https://www.chalmers.se/sv/personal/Sidor/balazs-
 Electrical Engineering, we work on research problems merging control theory and neural networks. This work is funded by [Centiro Solutions](https://www.centiro.se/).
 
 Academic Service
-------
+-----
 
-Since 2018, I am the [Vice-Dean for Research and Research Infrastructures](https://science.gu.se/english/about/organisation/steering_group/?languageId=100001&disableRedirect=true&returnUrl=http%3A%2F%2Fscience.gu.se%2Ffakulteten%2FOrganisation%2Fledningsgruppen%2F) at the [Faculty of Science and Technology](https://science.gu.se/), University of Gothenburg.
+2018-2026, I was the [Vice-Dean for Research and Research Infrastructures](https://science.gu.se/english/about/organisation/steering_group/?languageId=100001&disableRedirect=true&returnUrl=http%3A%2F%2Fscience.gu.se%2Ffakulteten%2FOrganisation%2Fledningsgruppen%2F) at the [Faculty of Science and Technology](https://science.gu.se/), University of Gothenburg.
 I chair the Faculty Board's [advisory committee](https://medarbetarportalen.gu.se/internt-science/organisation-styrning/styrelse-och-beredningsgrupper/forskningsberedningen/?languageId=100001&skipSSOCheck=true&referer=https%3A%2F%2Fwww.google.com%2F) advisory committee, where we discuss interdepartmental activities, review sabbatical applications and
 Faculty prizes and awards. We also organize faculty events. 
 
@@ -53,7 +54,7 @@ You are also welcome to contact me with your own project idea. I usually supervi
 - We are currently investigating ***Spatial cluster regularized regression models** in the context of spatial transcriptomics data. The idea is to find the key regulators that are associated with cell-states in different regions of the brain. This is joint work with [Sven Nelander's group](http://nelanderlab.org) at Uppsala University 
 - ***AI-Integromics.*** We have several theses projects centering on the development of data integration methods for systems biology using deep neural networks paired with structured regularization. This is joint work with [Mika Gustafsson's group](https://liu.se/en/employee/mikgu75") at Linköping University and [Sven Nelander's group](http://nelanderlab.org) at Uppsala University.
 - In our recent paper, [***Reconstructing the regulatory programs*** underlying the phenotypic plasticity of neural cancers](https://www.nature.com/articles/s41467-024-53954-3), we use an iterative clustering and model selection procedure to identify *regulatory programs* in glioblastoma. A current master thesis project focuses on generalizing this to other data distributions.
-- ***Digital twins for optimal drug combination identification.*** We are exploring how to use GBM growth models to generate synthetic data for accelerated drug-combination discovery. This project is related to the newly formed [CNSx3 center](https://strategiska.se/en/press-release/copy-of-the-brain-gets-sek-60-million/). This 60MSEK center *CNSx3: Transformative Models for Brain Diseases* will build brain organoid models to develop personalized treatment regimens. 
+- ***Digital twins for optimal drug combination identification.*** We are exploring how to use GBM growth models to generate synthetic data for accelerated drug-combination discovery. This project is related to the newly formed [CNSx3 center]([https://strategiska.se/en/press-release/copy-of-the-brain-gets-sek-60-million/](https://cnsx3.se/)). This 60MSEK center *CNSx3: Transformative Models for Brain Diseases* will build brain organoid models to develop personalized treatment regimens. 
 
 
 
