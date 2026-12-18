@@ -6,6 +6,18 @@ permalink: /vacancies/
 author_profile: true
 ---
 
-* Very happy to be a recipient of a new VR project grant "Investigating deep learning through the lens of adaptive kernels"! Looking to hire a new PhD student come fall 2025 - [Link to the application system](https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=p36059)
-Only applications submitted through the formal electronic system will be reviewed.
-* Excited to be part of the new multi-disciplinary research center [CNSx3: Transformative Models for Brain Diseases](https://strategiska.se/en/press-release/copy-of-the-brain-gets-sek-60-million/)! Looking to hire a PhD student starting fall 2025. [Link to the application system](https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=p36136). Only applications submitted through the formal electronic system will be reviewed. The [CNSx3 website](https://cnsx3.se/) is now up and running. 
+*  Very happy to be a part of the recently awarded KAW project "MUSIC – Mapping and Understanding Spatio-temporal adaptation In Cancer" with [Maria Tenje](https://www.uu.se/kontakt-och-organisation/personal?query=N14-1323), Uppsala University. We will hire a new PhD student come fall 2027 - Link to the [application portal](https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/?rmpage=job&rmjob=15288&rmlang=UK)
+* Please note that we are not able to pre-screen any applications - you need to submit through the portal!
+
+MUSIC is a multidisciplinary research consortium where we aim to develop advanced human tumour-on-chip systems that allow researchers to study how glioblastoma cells respond to controlled changes in their microenvironment. By combining live-cell imaging, molecular profiling, spatial transcriptomics and systematic experimental perturbations, MUSIC will generate rich, multimodal datasets describing tumour evolution across space and time.
+
+The Doctoral student will focus on developing statistical and machine-learning models of this complex biological system, integrating information about tumour cells, immune cells, vascular structures and their surrounding chemical and mechanical environments.
+
+The research will involve developing computational methods to represent cellular states, model interactions between cells and their microenvironment, and understand how these interactions influence tumour behaviour over time. You will intergrate time course data with high-resoluton endpoint spatial transcriptomics data. An important goal is to combine large-scale, high-dimensional data with interpretable models that can identify key drivers of tumour adaptation and generate predictions that can be tested experimentally.
+
+The project offers opportunities to work at the interface of modern statistical methodology, deep learning, computational biology and cancer research. The student will collaborate closely with experimental and computational researchers across the MUSIC consortium.
+
+* We are looking for a PhD student with strong mathematical and computational skills.
+* High degree of independence - able to find solutions in literature and computational resources.
+* Strong communicational skills, able to work in cross-disciplinary teams
+
