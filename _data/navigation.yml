@@ -23,8 +23,8 @@ main:
   #- title: "Blog Posts"
   #  url: /year-archive/
     
-  #- title: "Vacancies"
-  #  url: /vacancies/
+  - title: "Vacancies"
+    url: /vacancies/
     
  # - title: "Guide"
  #   url: /markdown/
