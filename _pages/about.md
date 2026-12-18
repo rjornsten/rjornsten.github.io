@@ -13,7 +13,7 @@ My group consists of students and postdocs, and master students that work on in-
 
 What's new?
 ------------
-* Very happy to be a part of the recently awarded KAW project "MUSIC – Mapping and Understanding Spatio-temporal adaptation In Cancer" with [Maria Tenje](https://www.uu.se/kontakt-och-organisation/personal?query=N14-1323), Uppsala University. We will hire a new PhD student come fall 2027 - see vacancies.
+* Very happy to be a part of the recently awarded KAW project "MUSIC – Mapping and Understanding Spatio-temporal adaptation In Cancer" with [Maria Tenje](https://www.uu.se/kontakt-och-organisation/personal?query=N14-1323), Uppsala University. We will hire a new PhD student come fall 2027 - see vacancies. The application portal is open now! Deadline Feb 22nd!
 * Our paper [Reconstructing the single-cell spatiotemporal dynamics of glioblastoma invasion](https://www.nature.com/articles/s41467-026-78908-9) has appeared in Nature Communcations. Congratulations to Hitesh Mangukiya and Madeleine Skeppås and all of the Nelander lab, and PhD students here at Chalmers/GU André Lasses Armatowski and  Linnea Hallin.
 * I am excited to be part of the multidisciplinary research center [CNSx3](https://cnsx3.se/), where researchers from UU, LiU, CTH and GU together with Navinci and Key to Brain work to develop new organoid-on-chip methods for novel therapeutic systems. 
 
